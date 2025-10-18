@@ -1,0 +1,20 @@
+[
+  {
+    "year": 2025,
+    "title": "Distributed Intelligent Adaptive Assessment for Vocational Schools",
+    "venue": "IJECE",
+    "authors": ["Your Name", "Coauthor A", "Coauthor B"],
+    "doi": "10.xxxx/ij-xxxx-2025",
+    "link": "https://doi.org/10.xxxx/ij-xxxx-2025",
+    "tags": ["Adaptive Testing","IR T-3PL","Kafka/Spark"]
+  },
+  {
+    "year": 2024,
+    "title": "HFLTS-based Decision Model for Livestock Spatial DSS",
+    "venue": "IJIV",
+    "authors": ["Your Name", "Coauthor C"],
+    "doi": "",
+    "link": "https://example.com/preprint.pdf",
+    "tags": ["HFLTS","TOPSIS","GIS"]
+  }
+]

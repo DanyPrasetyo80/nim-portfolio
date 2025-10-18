@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'nim-portfolio' title`, () => {
+  it(`should have the '243107040007-portfolio' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('nim-portfolio');
+    expect(app.title).toEqual('243107040007-portfolio');
   });
 
   it('should render title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, nim-portfolio');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, 243107040007-portfolio');
   });
 });

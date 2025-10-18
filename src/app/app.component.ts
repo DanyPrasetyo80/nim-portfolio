@@ -5,9 +5,8 @@ import { RouterOutlet } from '@angular/router';
   selector: 'app-root',
   standalone: true,
   imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  template: `<router-outlet></router-outlet>`
 })
 export class AppComponent {
-  title = 'nim-portfolio';
+  title = '243107040007-portfolio'; // ✅ tambahkan ini
 }

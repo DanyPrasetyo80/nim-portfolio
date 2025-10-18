@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "adaptive-assessment-101",
+    "title": "Adaptive Assessment 101",
+    "date": "2024-11-20",
+    "tags": ["EdTech", "IRT", "Analytics"],
+    "summary": "Pengantar singkat cara kerja tes adaptif dan apa manfaatnya untuk SMK/Politeknik."
+  },
+  {
+    "slug": "designing-offline-first",
+    "title": "Designing Offline-First Apps",
+    "date": "2025-01-15",
+    "tags": ["Architecture", "PWA"],
+    "summary": "Strategi sinkronisasi, cache, dan konflik untuk jaringan sekolah yang terbatas."
+  }
+]

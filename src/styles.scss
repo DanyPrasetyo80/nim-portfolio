@@ -1,1 +1,107 @@
-/* You can add global styles to this file, and also import other style files */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #1e293b, #334155, #0f172a);
+  color: #f8fafc;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1.5s ease-in-out;
+  position: relative;
+  overflow: hidden;
+
+  /* efek cahaya lembut di belakang */
+  &::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(56,189,248,0.15), transparent 70%);
+    z-index: 0;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    color: #38bdf8;
+    z-index: 1;
+    position: relative;
+  }
+
+  p {
+    max-width: 750px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #e2e8f0;
+    z-index: 1;
+    position: relative;
+  }
+
+  .cta {
+    z-index: 1;
+    position: relative;
+
+    a {
+      margin: 0 0.6rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    a[mat-flat-button] {
+      background: #38bdf8;
+      color: #0f172a;
+      box-shadow: 0 0 15px rgba(56,189,248,0.5);
+    }
+
+    a[mat-flat-button]:hover {
+      background: #0ea5e9;
+      transform: translateY(-3px);
+    }
+
+    a[mat-stroked-button] {
+      border-color: #38bdf8;
+      color: #38bdf8;
+    }
+
+    a[mat-stroked-button]:hover {
+      background: rgba(56,189,248,0.1);
+      transform: translateY(-3px);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Responsif untuk HP */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2rem;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+
+    .cta a {
+      display: block;
+      margin: 0.6rem auto;
+      width: 80%;
+    }
+  }
+}
